@@ -4,7 +4,7 @@ import SiteNav from "./site-nav";
 import PageContent from "./page-content";
 import { ProfileName } from "./demos/DiaShimmer";
 import reasonedLogo from "@/public/reasoned-logo.png";
-import founderDiaryLogo from "@/public/founder-diary-logo.png";
+import apparotechLogo from "@/public/apparotech-innovation-logo.png";
 
 const borel = Borel({ weight: "400", subsets: ["latin"], display: "swap" });
 
@@ -14,15 +14,14 @@ const experience = [
     company: "Reasoned.",
     logo: reasonedLogo,
     role: "Software Engineer Intern",
-    dates: "Aug 2026 – present",
+    dates: "Aug – Oct 2026",
     description:
       "Built real-time AI voice assistants and an AI CV tailoring engine with Go, React, and TypeScript.",
   },
   {
     id: "founder-diary",
-    company: "Founder Diary",
-    logo: founderDiaryLogo,
-    href: "https://founderdiary.in",
+    company: "Apparotech Innovation",
+    logo: apparotechLogo,
     role: "Software Developer Intern",
     dates: "Jul – Sep 2026",
     description:
@@ -74,13 +73,7 @@ export default function Home() {
                 </div>
                 <div className="experience-content">
                   <div className="experience-heading">
-                    <h3>
-                      {entry.href ? (
-                        <a href={entry.href} target="_blank" rel="noopener noreferrer">
-                          {entry.company}
-                        </a>
-                      ) : entry.company}
-                    </h3>
+                    <h3>{entry.company}</h3>
                     <p className="experience-meta">
                       <span className="experience-separator" aria-hidden="true">·</span>
                       <span>{entry.role}</span>
