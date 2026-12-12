@@ -3,6 +3,7 @@ import { Borel } from "next/font/google";
 import SiteNav from "./site-nav";
 import PageContent from "./page-content";
 import { ProfileName } from "./demos/DiaShimmer";
+import verdentraLogo from "@/public/verdentra-logo.png";
 import reasonedLogo from "@/public/reasoned-logo.png";
 import apparotechLogo from "@/public/apparotech-innovation-logo.png";
 
@@ -11,6 +12,15 @@ const borel = Borel({ weight: "400", subsets: ["latin"], display: "swap" });
 const experience = [
   {
     id: "now",
+    company: "Verdentra",
+    logo: verdentraLogo,
+    role: "Software Engineer",
+    dates: "Nov 2026 – Present",
+    description:
+      "Building full-stack applications for client projects using ASP.NET Core and Clean Architecture. Developing REST APIs, implementing business logic, and integrating frontend components with backend services.",
+  },
+  {
+    id: "reasoned",
     company: "Reasoned.",
     logo: reasonedLogo,
     role: "Software Engineer Intern",
